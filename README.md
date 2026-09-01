@@ -1,6 +1,11 @@
 # BSETD: Bayesian Spectral Emotion Transition Discovery
 
-Anonymous code release accompanying the paper *Bayesian Spectral Emotion Transition Discovery from Multi-Annotator Disagreement*. All identifying information (author names, institutions, repository URLs) has been removed for double-blind review.
+Code release accompanying the paper *Bayesian Spectral Emotion Transition Discovery from Multi-Annotator Disagreement*, accepted at the **IEEE International Conference on Data Mining (ICDM) 2026**, Research Track (Shenyang, China, November 2026).
+
+**Authors**
+
+- Keito Inoshita — Faculty of Business and Commerce, Kansai University, Suita, Japan; Data Science and AI Innovation Research Promotion Center, Shiga University, Hikone, Japan
+- Takato Ueno — Graduate School of Data Science, Shiga University, Hikone, Japan
 
 ## Overview
 
@@ -14,7 +19,7 @@ BSETD is a two-stage framework for discovering emotion-transition structure in m
 ```
 .
 ├── README.md                       # this file
-├── LICENSE                         # MIT (to be released after de-anonymization)
+├── LICENSE                         # MIT
 ├── requirements.txt                # pinned Python dependencies
 ├── reproduce_main.sh               # one-shot reproduction script
 ├── bsetd/                          # implementation
@@ -161,8 +166,19 @@ Cross-corpus pairwise Pearson correlations across the 42 off-diagonal cells:
 
 ## License
 
-Anonymous submission. An open-source license (MIT) will be applied with the de-anonymized version.
+Released under the MIT License. See [`LICENSE`](LICENSE).
 
 ## Citation
 
-A citation entry will be provided after de-anonymization.
+```bibtex
+@inproceedings{inoshita2026bsetd,
+  author    = {Keito Inoshita and Takato Ueno},
+  title     = {Bayesian Spectral Emotion Transition Discovery from Multi-Annotator Disagreement},
+  booktitle = {Proceedings of the IEEE International Conference on Data Mining (ICDM)},
+  year      = {2026},
+  address   = {Shenyang, China},
+  note      = {To appear}
+}
+```
+
+The page numbers and DOI will be added to this entry once the proceedings are published.
