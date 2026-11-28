@@ -1,8 +1,8 @@
 """Run BSETD Stage 1+2 on DailyDialog with one-hot soft labels (hard label baseline).
 
 This serves two purposes: it adds DailyDialog as a third corpus to our cross-corpus
-robustness analysis, and it gives the hard-label baseline against which the future
-GPT-4o N=5 LLM-soft-label run will be compared. The expected pattern is that
+robustness analysis, and it gives the hard-label baseline against which the
+gpt-5.4-mini N=5 LLM-soft-label run is compared. The expected pattern is that
 hard-label transitions on DailyDialog show similar off-diagonal structure to the
 multi-rater corpora (high Pearson with EmotionLines, lower than EL vs MELD),
 quantifying how much structural information is recoverable from hard labels alone.
