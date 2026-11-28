@@ -1,0 +1,8 @@
+# The join script writes the DailyDialog text back into this file. DailyDialog
+# is under CC BY-NC-SA 4.0 and is deliberately not redistributed here, so the
+# joined copy must never be committed.
+data_processed/dailydialog_llm_softlabels_with_text.*
+
+__pycache__/
+*.pyc
+.DS_Store
